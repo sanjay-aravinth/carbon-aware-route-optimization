@@ -1,0 +1,5 @@
+vehicle_id,vehicle_type,emission_factor_kg_per_km,average_fuel_efficiency_kmpl
+1,Diesel,0.27,14
+2,Petrol,0.24,16
+3,Electric,0.05,6
+4,CNG,0.18,18
